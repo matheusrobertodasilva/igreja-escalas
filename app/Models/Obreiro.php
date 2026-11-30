@@ -3,12 +3,13 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 
 class Obreiro extends Model
 {
     use HasFactory;
 
-    // protected $table = 'escalas';
+    protected $table = 'obreiros';
 
      protected $fillable = [
         'nome',
