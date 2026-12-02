@@ -12,5 +12,14 @@ Route::middleware([
     'verified',
 ])->group(function () {
     Route::get('/dashboard', [MainController::class, 'dashboard'])->name('dashboard');
-    // Route::get('/dashboard', [])->name('');
+
+    // Obreiros
+    Route::get('/obreiros', [MainController::class, 'obreiros'])->name('obreiros');
+    Route::post('/obreiros/create-obreiro', [MainController::class, 'createObreiro'])->name('obreiros.create-obreiro');
+    Route::get('/obreiros/{id}/edit', [MainController::class, 'editObreiro'])->name('obreiros.edit');
+    Route::delete('/obreiros/{id}', [MainController::class, 'deleteObreiro'])->name('obreiros.delete');
+
+    // Escalas
+    Route::get('/escalas', [MainController::class, 'escalas'])->name('escalas');
+    Route::get('/escalas/create-escala', [MainController::class, 'createEscala'])->name('escalas.create-escala');
 });

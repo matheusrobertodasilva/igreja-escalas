@@ -18,6 +18,6 @@ class Obreiro extends Model
     ];
 
     protected $casts = [
-         'data_nascimento' => 'date',
+         'data_nascimento' => 'date:d-m-Y',
     ];
 }

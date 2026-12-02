@@ -26,6 +26,6 @@ class Escala extends Model
     ];
 
     protected $casts = [
-         'data' => 'date',
+         'data' => 'date:d-m-Y',
     ];
 }
